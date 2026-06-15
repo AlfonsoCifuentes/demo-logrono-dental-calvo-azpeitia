@@ -1,23 +1,25 @@
 # Email draft - Clínica Dental Calvo Azpeitia
 
 - To: citas@clinicadentalcalvoazpeitia.es
-- Subject: Clínica Dental Calvo Azpeitia: propuesta web centrada en pacientes y tratamientos
+- Subject: Propuesta web para Clínica Dental Calvo Azpeitia
 - Proposed price: 650 EUR
 - Demo: https://demo-logrono-dental-calvo-azpeitia.vercel.app
 - Source: https://www.clinicadentalcalvoazpeitia.es/index.php/clinica
 
 Hola,
 
+Soy Alfonso Cifuentes, diseñador web.
+
 He preparado una propuesta visual para Clínica Dental Calvo Azpeitia:
 https://demo-logrono-dental-calvo-azpeitia.vercel.app
 
-Ahora la página está redactada como una web final de clínica dental: equipo, tecnología, implantes, prótesis, odontología general, estética y llamada a cita clara.
+La he enfocado como una web final para pacientes: tratamientos claros, tecnología, implantología, prótesis, estética dental, revisiones y una llamada a cita visible desde móvil.
 
-La oportunidad de mejora está en que la web actual contiene información valiosa, pero puede presentarse de forma más visual y directa, especialmente en móvil. La propuesta ayuda a que el paciente entienda tratamientos, confianza clínica y siguiente paso.
+Me parece que vuestra trayectoria y la parte tecnológica pueden lucir más si se presentan con una estructura más visual y directa, sin que el paciente tenga que buscar demasiado.
 
-Presupuesto cerrado: 650 EUR, pago único. Incluye rediseño responsive, traspaso de contenido, optimización de contacto, secciones de tratamientos y publicación.
+El presupuesto para dejarla adaptada y publicada sería de 650 EUR, pago único. Incluye diseño responsive, traspaso de contenido, secciones de tratamientos, optimización de contacto y publicación.
 
-Si os encaja, puedo enseñaros la propuesta y adaptarla a vuestras fotos reales.
+Si os gusta el enfoque, puedo adaptarla con fotos reales de la clínica y revisarla con vosotros en una llamada corta.
 
 Un saludo,
 Alfonso Cifuentes

@@ -12,8 +12,9 @@
   "demo_url": "https://demo-logrono-dental-calvo-azpeitia.vercel.app",
   "github_url": "https://github.com/AlfonsoCifuentes/demo-logrono-dental-calvo-azpeitia",
   "outreach_queue_id": "hermes-webdemo-20260615-004",
-  "outreach_version": "hermes-client-facing-copy-v2-20260615",
+  "outreach_version": "hermes-human-intro-v3-20260615",
   "outreach_contact_type": "email público de citas; no localizado CEO/RRHH público",
   "proposed_price": "650 EUR",
-  "website_copy_mode": "client_facing_final_site"
+  "website_copy_mode": "client_facing_final_site",
+  "outreach_tone": "human_intro"
 }
